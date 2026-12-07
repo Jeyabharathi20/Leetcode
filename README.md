@@ -64,18 +64,21 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Jeyabharathi20/Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/Jeyabharathi20/Leetcode/tree/master/2696-minimum-string-length-after-removing-substrings) |
+| [3174-clear-digits](https://github.com/Jeyabharathi20/Leetcode/tree/master/3174-clear-digits) |
 ## String
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/Jeyabharathi20/Leetcode/tree/master/0049-group-anagrams) |
 | [0856-score-of-parentheses](https://github.com/Jeyabharathi20/Leetcode/tree/master/0856-score-of-parentheses) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/Jeyabharathi20/Leetcode/tree/master/2696-minimum-string-length-after-removing-substrings) |
+| [3174-clear-digits](https://github.com/Jeyabharathi20/Leetcode/tree/master/3174-clear-digits) |
 | [3931-check-adjacent-digit-differences](https://github.com/Jeyabharathi20/Leetcode/tree/master/3931-check-adjacent-digit-differences) |
 ## Stack
 |  |
 | ------- |
 | [0856-score-of-parentheses](https://github.com/Jeyabharathi20/Leetcode/tree/master/0856-score-of-parentheses) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/Jeyabharathi20/Leetcode/tree/master/2696-minimum-string-length-after-removing-substrings) |
+| [3174-clear-digits](https://github.com/Jeyabharathi20/Leetcode/tree/master/3174-clear-digits) |
 ## Bracket Sequences
 |  |
 | ------- |
