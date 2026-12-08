@@ -118,4 +118,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1729-find-followers-count](https://github.com/Jeyabharathi20/Leetcode/tree/master/1729-find-followers-count) |
 | [1757-recyclable-and-low-fat-products](https://github.com/Jeyabharathi20/Leetcode/tree/master/1757-recyclable-and-low-fat-products) |
 | [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/Jeyabharathi20/Leetcode/tree/master/2356-number-of-unique-subjects-taught-by-each-teacher) |
+## Linked List
+|  |
+| ------- |
+| [0707-design-linked-list](https://github.com/Jeyabharathi20/Leetcode/tree/master/0707-design-linked-list) |
+## Design
+|  |
+| ------- |
+| [0707-design-linked-list](https://github.com/Jeyabharathi20/Leetcode/tree/master/0707-design-linked-list) |
 <!---LeetCode Topics End-->
