@@ -122,10 +122,15 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0203-remove-linked-list-elements](https://github.com/Jeyabharathi20/Leetcode/tree/master/0203-remove-linked-list-elements) |
 | [0707-design-linked-list](https://github.com/Jeyabharathi20/Leetcode/tree/master/0707-design-linked-list) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/Jeyabharathi20/Leetcode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 ## Design
 |  |
 | ------- |
 | [0707-design-linked-list](https://github.com/Jeyabharathi20/Leetcode/tree/master/0707-design-linked-list) |
+## Recursion
+|  |
+| ------- |
+| [0203-remove-linked-list-elements](https://github.com/Jeyabharathi20/Leetcode/tree/master/0203-remove-linked-list-elements) |
 <!---LeetCode Topics End-->
