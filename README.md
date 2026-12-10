@@ -121,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0196-delete-duplicate-emails](https://github.com/Jeyabharathi20/Leetcode/tree/master/0196-delete-duplicate-emails) |
 | [0570-managers-with-at-least-5-direct-reports](https://github.com/Jeyabharathi20/Leetcode/tree/master/0570-managers-with-at-least-5-direct-reports) |
 | [1068-product-sales-analysis-i](https://github.com/Jeyabharathi20/Leetcode/tree/master/1068-product-sales-analysis-i) |
+| [1211-queries-quality-and-percentage](https://github.com/Jeyabharathi20/Leetcode/tree/master/1211-queries-quality-and-percentage) |
 | [1251-average-selling-price](https://github.com/Jeyabharathi20/Leetcode/tree/master/1251-average-selling-price) |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/Jeyabharathi20/Leetcode/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
 | [1517-find-users-with-valid-e-mails](https://github.com/Jeyabharathi20/Leetcode/tree/master/1517-find-users-with-valid-e-mails) |
