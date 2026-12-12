@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1046-last-stone-weight](https://github.com/Jeyabharathi20/Leetcode/tree/master/1046-last-stone-weight) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Jeyabharathi20/Leetcode/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/Jeyabharathi20/Leetcode/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
+| [1861-rotating-the-box](https://github.com/Jeyabharathi20/Leetcode/tree/master/1861-rotating-the-box) |
 | [2057-smallest-index-with-equal-value](https://github.com/Jeyabharathi20/Leetcode/tree/master/2057-smallest-index-with-equal-value) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Jeyabharathi20/Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Jeyabharathi20/Leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -47,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/Jeyabharathi20/Leetcode/tree/master/0189-rotate-array) |
 | [0234-palindrome-linked-list](https://github.com/Jeyabharathi20/Leetcode/tree/master/0234-palindrome-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/Jeyabharathi20/Leetcode/tree/master/0876-middle-of-the-linked-list) |
+| [1861-rotating-the-box](https://github.com/Jeyabharathi20/Leetcode/tree/master/1861-rotating-the-box) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Jeyabharathi20/Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Jeyabharathi20/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Binary Search
@@ -183,4 +185,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Jeyabharathi20/Leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
+## Matrix
+|  |
+| ------- |
+| [1861-rotating-the-box](https://github.com/Jeyabharathi20/Leetcode/tree/master/1861-rotating-the-box) |
 <!---LeetCode Topics End-->
