@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Jeyabharathi20/Leetcode/tree/master/0002-add-two-numbers) |
+| [0070-climbing-stairs](https://github.com/Jeyabharathi20/Leetcode/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/Jeyabharathi20/Leetcode/tree/master/0189-rotate-array) |
 | [0371-sum-of-two-integers](https://github.com/Jeyabharathi20/Leetcode/tree/master/0371-sum-of-two-integers) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/Jeyabharathi20/Leetcode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
@@ -119,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/Jeyabharathi20/Leetcode/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/Jeyabharathi20/Leetcode/tree/master/0118-pascals-triangle) |
 | [0152-maximum-product-subarray](https://github.com/Jeyabharathi20/Leetcode/tree/master/0152-maximum-product-subarray) |
 ## Bit Manipulation
@@ -231,4 +233,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/Jeyabharathi20/Leetcode/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/Jeyabharathi20/Leetcode/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/Jeyabharathi20/Leetcode/tree/master/0078-subsets) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/Jeyabharathi20/Leetcode/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
