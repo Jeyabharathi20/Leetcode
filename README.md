@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Jeyabharathi20/Leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Jeyabharathi20/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/Jeyabharathi20/Leetcode/tree/master/0189-rotate-array) |
+| [0322-coin-change](https://github.com/Jeyabharathi20/Leetcode/tree/master/0322-coin-change) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Jeyabharathi20/Leetcode/tree/master/0540-single-element-in-a-sorted-array) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/Jeyabharathi20/Leetcode/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [0875-koko-eating-bananas](https://github.com/Jeyabharathi20/Leetcode/tree/master/0875-koko-eating-bananas) |
@@ -123,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/Jeyabharathi20/Leetcode/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/Jeyabharathi20/Leetcode/tree/master/0118-pascals-triangle) |
 | [0152-maximum-product-subarray](https://github.com/Jeyabharathi20/Leetcode/tree/master/0152-maximum-product-subarray) |
+| [0322-coin-change](https://github.com/Jeyabharathi20/Leetcode/tree/master/0322-coin-change) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -237,4 +239,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Jeyabharathi20/Leetcode/tree/master/0070-climbing-stairs) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/Jeyabharathi20/Leetcode/tree/master/0322-coin-change) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/Jeyabharathi20/Leetcode/tree/master/0322-coin-change) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/Jeyabharathi20/Leetcode/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
