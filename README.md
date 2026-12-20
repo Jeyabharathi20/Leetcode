@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1509-minimum-difference-between-largest-and-smallest-value-in-three-moves](https://github.com/Jeyabharathi20/Leetcode/tree/master/1509-minimum-difference-between-largest-and-smallest-value-in-three-moves) |
 | [1861-rotating-the-box](https://github.com/Jeyabharathi20/Leetcode/tree/master/1861-rotating-the-box) |
 | [2057-smallest-index-with-equal-value](https://github.com/Jeyabharathi20/Leetcode/tree/master/2057-smallest-index-with-equal-value) |
+| [2104-sum-of-subarray-ranges](https://github.com/Jeyabharathi20/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Jeyabharathi20/Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2239-find-closest-number-to-zero](https://github.com/Jeyabharathi20/Leetcode/tree/master/2239-find-closest-number-to-zero) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Jeyabharathi20/Leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -113,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/Jeyabharathi20/Leetcode/tree/master/0234-palindrome-linked-list) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/Jeyabharathi20/Leetcode/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [0856-score-of-parentheses](https://github.com/Jeyabharathi20/Leetcode/tree/master/0856-score-of-parentheses) |
+| [2104-sum-of-subarray-ranges](https://github.com/Jeyabharathi20/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/Jeyabharathi20/Leetcode/tree/master/2696-minimum-string-length-after-removing-substrings) |
 | [3174-clear-digits](https://github.com/Jeyabharathi20/Leetcode/tree/master/3174-clear-digits) |
 ## Bracket Sequences
@@ -231,6 +233,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/Jeyabharathi20/Leetcode/tree/master/0581-shortest-unsorted-continuous-subarray) |
+| [2104-sum-of-subarray-ranges](https://github.com/Jeyabharathi20/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
 ## Backtracking
 |  |
 | ------- |
