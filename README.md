@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/Jeyabharathi20/Leetcode/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/Jeyabharathi20/Leetcode/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1509-minimum-difference-between-largest-and-smallest-value-in-three-moves](https://github.com/Jeyabharathi20/Leetcode/tree/master/1509-minimum-difference-between-largest-and-smallest-value-in-three-moves) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Jeyabharathi20/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Quicksort
 |  |
 | ------- |
@@ -107,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1869-longer-contiguous-segments-of-ones-than-zeros](https://github.com/Jeyabharathi20/Leetcode/tree/master/1869-longer-contiguous-segments-of-ones-than-zeros) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/Jeyabharathi20/Leetcode/tree/master/2696-minimum-string-length-after-removing-substrings) |
 | [3174-clear-digits](https://github.com/Jeyabharathi20/Leetcode/tree/master/3174-clear-digits) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Jeyabharathi20/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Jeyabharathi20/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 | [3931-check-adjacent-digit-differences](https://github.com/Jeyabharathi20/Leetcode/tree/master/3931-check-adjacent-digit-differences) |
 ## Stack
@@ -145,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/Jeyabharathi20/Leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Jeyabharathi20/Leetcode/tree/master/0160-intersection-of-two-linked-lists) |
 | [2729-check-if-the-number-is-fascinating](https://github.com/Jeyabharathi20/Leetcode/tree/master/2729-check-if-the-number-is-fascinating) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Jeyabharathi20/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Enumeration
 |  |
 | ------- |
@@ -235,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/Jeyabharathi20/Leetcode/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/Jeyabharathi20/Leetcode/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1509-minimum-difference-between-largest-and-smallest-value-in-three-moves](https://github.com/Jeyabharathi20/Leetcode/tree/master/1509-minimum-difference-between-largest-and-smallest-value-in-three-moves) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Jeyabharathi20/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -263,4 +267,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/Jeyabharathi20/Leetcode/tree/master/0322-coin-change) |
+## Counting
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Jeyabharathi20/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 <!---LeetCode Topics End-->
