@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Jeyabharathi20/Leetcode/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/Jeyabharathi20/Leetcode/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1509-minimum-difference-between-largest-and-smallest-value-in-three-moves](https://github.com/Jeyabharathi20/Leetcode/tree/master/1509-minimum-difference-between-largest-and-smallest-value-in-three-moves) |
+| [1848-minimum-distance-to-the-target-element](https://github.com/Jeyabharathi20/Leetcode/tree/master/1848-minimum-distance-to-the-target-element) |
 | [1861-rotating-the-box](https://github.com/Jeyabharathi20/Leetcode/tree/master/1861-rotating-the-box) |
 | [2057-smallest-index-with-equal-value](https://github.com/Jeyabharathi20/Leetcode/tree/master/2057-smallest-index-with-equal-value) |
 | [2104-sum-of-subarray-ranges](https://github.com/Jeyabharathi20/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
