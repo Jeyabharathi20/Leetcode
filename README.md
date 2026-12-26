@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2239-find-closest-number-to-zero](https://github.com/Jeyabharathi20/Leetcode/tree/master/2239-find-closest-number-to-zero) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Jeyabharathi20/Leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Jeyabharathi20/Leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3842-toggle-light-bulbs](https://github.com/Jeyabharathi20/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
 |  |
 | ------- |
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/Jeyabharathi20/Leetcode/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1509-minimum-difference-between-largest-and-smallest-value-in-three-moves](https://github.com/Jeyabharathi20/Leetcode/tree/master/1509-minimum-difference-between-largest-and-smallest-value-in-three-moves) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Jeyabharathi20/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/Jeyabharathi20/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Quicksort
 |  |
 | ------- |
@@ -106,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2149-rearrange-array-elements-by-sign](https://github.com/Jeyabharathi20/Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/Jeyabharathi20/Leetcode/tree/master/2696-minimum-string-length-after-removing-substrings) |
 | [3174-clear-digits](https://github.com/Jeyabharathi20/Leetcode/tree/master/3174-clear-digits) |
+| [3842-toggle-light-bulbs](https://github.com/Jeyabharathi20/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
@@ -156,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1893-check-if-all-the-integers-in-a-range-are-covered](https://github.com/Jeyabharathi20/Leetcode/tree/master/1893-check-if-all-the-integers-in-a-range-are-covered) |
 | [2729-check-if-the-number-is-fascinating](https://github.com/Jeyabharathi20/Leetcode/tree/master/2729-check-if-the-number-is-fascinating) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Jeyabharathi20/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/Jeyabharathi20/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Enumeration
 |  |
 | ------- |
