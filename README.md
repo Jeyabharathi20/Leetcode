@@ -101,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2729-check-if-the-number-is-fascinating](https://github.com/Jeyabharathi20/Leetcode/tree/master/2729-check-if-the-number-is-fascinating) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Jeyabharathi20/Leetcode/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Jeyabharathi20/Leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3894-traffic-signal-color](https://github.com/Jeyabharathi20/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
@@ -109,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/Jeyabharathi20/Leetcode/tree/master/2696-minimum-string-length-after-removing-substrings) |
 | [3174-clear-digits](https://github.com/Jeyabharathi20/Leetcode/tree/master/3174-clear-digits) |
 | [3842-toggle-light-bulbs](https://github.com/Jeyabharathi20/Leetcode/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Jeyabharathi20/Leetcode/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
 | ------- |
@@ -120,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3174-clear-digits](https://github.com/Jeyabharathi20/Leetcode/tree/master/3174-clear-digits) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Jeyabharathi20/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Jeyabharathi20/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/Jeyabharathi20/Leetcode/tree/master/3894-traffic-signal-color) |
 | [3931-check-adjacent-digit-differences](https://github.com/Jeyabharathi20/Leetcode/tree/master/3931-check-adjacent-digit-differences) |
 ## Stack
 |  |
