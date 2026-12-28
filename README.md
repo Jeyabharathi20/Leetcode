@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1991-find-the-middle-index-in-array](https://github.com/Jeyabharathi20/Leetcode/tree/master/1991-find-the-middle-index-in-array) |
 | [2057-smallest-index-with-equal-value](https://github.com/Jeyabharathi20/Leetcode/tree/master/2057-smallest-index-with-equal-value) |
 | [2104-sum-of-subarray-ranges](https://github.com/Jeyabharathi20/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
+| [2134-minimum-swaps-to-group-all-1s-together-ii](https://github.com/Jeyabharathi20/Leetcode/tree/master/2134-minimum-swaps-to-group-all-1s-together-ii) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Jeyabharathi20/Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2239-find-closest-number-to-zero](https://github.com/Jeyabharathi20/Leetcode/tree/master/2239-find-closest-number-to-zero) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Jeyabharathi20/Leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -236,6 +237,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sliding Window
 |  |
 | ------- |
+| [2134-minimum-swaps-to-group-all-1s-together-ii](https://github.com/Jeyabharathi20/Leetcode/tree/master/2134-minimum-swaps-to-group-all-1s-together-ii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Jeyabharathi20/Leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Number Theory
 |  |
