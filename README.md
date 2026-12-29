@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/Jeyabharathi20/Leetcode/tree/master/0189-rotate-array) |
 | [0322-coin-change](https://github.com/Jeyabharathi20/Leetcode/tree/master/0322-coin-change) |
 | [0377-combination-sum-iv](https://github.com/Jeyabharathi20/Leetcode/tree/master/0377-combination-sum-iv) |
+| [0455-assign-cookies](https://github.com/Jeyabharathi20/Leetcode/tree/master/0455-assign-cookies) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Jeyabharathi20/Leetcode/tree/master/0540-single-element-in-a-sorted-array) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/Jeyabharathi20/Leetcode/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [0875-koko-eating-bananas](https://github.com/Jeyabharathi20/Leetcode/tree/master/0875-koko-eating-bananas) |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/Jeyabharathi20/Leetcode/tree/master/0015-3sum) |
 | [0049-group-anagrams](https://github.com/Jeyabharathi20/Leetcode/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/Jeyabharathi20/Leetcode/tree/master/0056-merge-intervals) |
+| [0455-assign-cookies](https://github.com/Jeyabharathi20/Leetcode/tree/master/0455-assign-cookies) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/Jeyabharathi20/Leetcode/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/Jeyabharathi20/Leetcode/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1509-minimum-difference-between-largest-and-smallest-value-in-three-moves](https://github.com/Jeyabharathi20/Leetcode/tree/master/1509-minimum-difference-between-largest-and-smallest-value-in-three-moves) |
@@ -59,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/Jeyabharathi20/Leetcode/tree/master/0056-merge-intervals) |
+| [0455-assign-cookies](https://github.com/Jeyabharathi20/Leetcode/tree/master/0455-assign-cookies) |
 ## Two Pointers
 |  |
 | ------- |
@@ -73,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Jeyabharathi20/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/Jeyabharathi20/Leetcode/tree/master/0189-rotate-array) |
 | [0234-palindrome-linked-list](https://github.com/Jeyabharathi20/Leetcode/tree/master/0234-palindrome-linked-list) |
+| [0455-assign-cookies](https://github.com/Jeyabharathi20/Leetcode/tree/master/0455-assign-cookies) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/Jeyabharathi20/Leetcode/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [0876-middle-of-the-linked-list](https://github.com/Jeyabharathi20/Leetcode/tree/master/0876-middle-of-the-linked-list) |
 | [1861-rotating-the-box](https://github.com/Jeyabharathi20/Leetcode/tree/master/1861-rotating-the-box) |
@@ -254,6 +258,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0455-assign-cookies](https://github.com/Jeyabharathi20/Leetcode/tree/master/0455-assign-cookies) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/Jeyabharathi20/Leetcode/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/Jeyabharathi20/Leetcode/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1509-minimum-difference-between-largest-and-smallest-value-in-three-moves](https://github.com/Jeyabharathi20/Leetcode/tree/master/1509-minimum-difference-between-largest-and-smallest-value-in-three-moves) |
