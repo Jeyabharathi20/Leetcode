@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0377-combination-sum-iv](https://github.com/Jeyabharathi20/Leetcode/tree/master/0377-combination-sum-iv) |
 | [0455-assign-cookies](https://github.com/Jeyabharathi20/Leetcode/tree/master/0455-assign-cookies) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Jeyabharathi20/Leetcode/tree/master/0540-single-element-in-a-sorted-array) |
+| [0575-distribute-candies](https://github.com/Jeyabharathi20/Leetcode/tree/master/0575-distribute-candies) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/Jeyabharathi20/Leetcode/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [0875-koko-eating-bananas](https://github.com/Jeyabharathi20/Leetcode/tree/master/0875-koko-eating-bananas) |
 | [0994-rotting-oranges](https://github.com/Jeyabharathi20/Leetcode/tree/master/0994-rotting-oranges) |
@@ -164,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/Jeyabharathi20/Leetcode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Jeyabharathi20/Leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Jeyabharathi20/Leetcode/tree/master/0160-intersection-of-two-linked-lists) |
+| [0575-distribute-candies](https://github.com/Jeyabharathi20/Leetcode/tree/master/0575-distribute-candies) |
 | [1893-check-if-all-the-integers-in-a-range-are-covered](https://github.com/Jeyabharathi20/Leetcode/tree/master/1893-check-if-all-the-integers-in-a-range-are-covered) |
 | [2729-check-if-the-number-is-fascinating](https://github.com/Jeyabharathi20/Leetcode/tree/master/2729-check-if-the-number-is-fascinating) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Jeyabharathi20/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
