@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2104-sum-of-subarray-ranges](https://github.com/Jeyabharathi20/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
 | [2134-minimum-swaps-to-group-all-1s-together-ii](https://github.com/Jeyabharathi20/Leetcode/tree/master/2134-minimum-swaps-to-group-all-1s-together-ii) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Jeyabharathi20/Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2164-sort-even-and-odd-indices-independently](https://github.com/Jeyabharathi20/Leetcode/tree/master/2164-sort-even-and-odd-indices-independently) |
 | [2239-find-closest-number-to-zero](https://github.com/Jeyabharathi20/Leetcode/tree/master/2239-find-closest-number-to-zero) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Jeyabharathi20/Leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Jeyabharathi20/Leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/Jeyabharathi20/Leetcode/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/Jeyabharathi20/Leetcode/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1509-minimum-difference-between-largest-and-smallest-value-in-three-moves](https://github.com/Jeyabharathi20/Leetcode/tree/master/1509-minimum-difference-between-largest-and-smallest-value-in-three-moves) |
+| [2164-sort-even-and-odd-indices-independently](https://github.com/Jeyabharathi20/Leetcode/tree/master/2164-sort-even-and-odd-indices-independently) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Jeyabharathi20/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/Jeyabharathi20/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Quicksort
